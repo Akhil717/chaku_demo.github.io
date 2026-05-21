@@ -2039,7 +2039,7 @@ function setRole(r){
 }
 function setScreen(role,screen,el){
   const prefix=role+'-';
-  document.querySelectorAll('[id^="'+prefix+'"]').forEach(s=>s.classList.toggle('active',s.id===prefix+screen));
+  document.querySelectorAll('.ss[id^="'+prefix+'"]').forEach(s=>s.classList.toggle('active',s.id===prefix+screen));
   if(el){const bar=el.closest('.stabs');if(bar)bar.querySelectorAll('.stab').forEach(t=>t.classList.toggle('active',t===el));}
   runCountUps();
   setTimeout(()=>animateBars(document.getElementById(prefix+screen)),50);
